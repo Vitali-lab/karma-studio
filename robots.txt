@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+
+Host: vitali-lab.github.io
+Sitemap: https://vitali-lab.github.io/karma-studio/sitemap.xml

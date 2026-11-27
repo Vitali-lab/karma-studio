@@ -1,0 +1,24 @@
+{
+  "name": "Karma Studio — бьюти-коворкинг в Минске",
+  "short_name": "Karma Studio",
+  "description": "Аренда кресла для мастеров, обучение и мастера по стрижкам на Максима Танка, 20.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1ece4",
+  "theme_color": "#f86826",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
